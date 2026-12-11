@@ -23,8 +23,8 @@
       "negative_keywords": []
     },
     {
-      "name": "あみあみ公式X（告知監視）",
-      "url": "https://nitter.net/amiami_figure/rss",
+      "name": "あみあみ（新着インデックス監視）",
+      "url": "https://news.google.com/rss/search?q=site:amiami.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja",
       "mode": "keyword",
       "keywords": [
         "ドレスアップコレクション"
@@ -32,8 +32,17 @@
       "negative_keywords": []
     },
     {
-      "name": "アニメイト通販公式X（告知監視）",
-      "url": "https://nitter.net/animateonline/rss",
+      "name": "アニメイト通販（新着インデックス監視）",
+      "url": "https://news.google.com/rss/search?q=site:animate-onlineshop.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja",
+      "mode": "keyword",
+      "keywords": [
+        "ドレスアップコレクション"
+      ],
+      "negative_keywords": []
+    },
+    {
+      "name": "ホビーステーション（新着インデックス監視）",
+      "url": "https://news.google.com/rss/search?q=%E3%83%9B%E3%83%93%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja",
       "mode": "keyword",
       "keywords": [
         "ドレスアップコレクション"
