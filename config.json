@@ -48,6 +48,33 @@
         "ドレスアップコレクション"
       ],
       "negative_keywords": []
+    },
+    {
+      "name": "駿河屋（新着インデックス監視）",
+      "url": "https://news.google.com/rss/search?q=site:suruga-ya.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja",
+      "mode": "keyword",
+      "keywords": [
+        "ドレスアップコレクション"
+      ],
+      "negative_keywords": []
+    },
+    {
+      "name": "ヨドバシ（新着インデックス監視）",
+      "url": "https://news.google.com/rss/search?q=site:yodobashi.com+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja",
+      "mode": "keyword",
+      "keywords": [
+        "ドレスアップコレクション"
+      ],
+      "negative_keywords": []
+    },
+    {
+      "name": "ビックカメラ（新着インデックス監視）",
+      "url": "https://news.google.com/rss/search?q=site:biccamera.com+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja",
+      "mode": "keyword",
+      "keywords": [
+        "ドレスアップコレクション"
+      ],
+      "negative_keywords": []
     }
   ]
 }
