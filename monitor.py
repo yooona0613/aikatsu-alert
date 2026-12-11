@@ -52,7 +52,7 @@ def html_to_text(html):
 
 def send_ntfy(title, message, click_url=None):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
-    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").strip().rstrip("/")
+    server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").strip().rstrip("/")
     token = os.environ.get("NTFY_TOKEN", "").strip()
 
     if not topic:
