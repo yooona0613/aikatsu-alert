@@ -2,41 +2,43 @@
   "https://p-bandai.jp/item/search/?q=%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84+%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%83%83%E3%83%97%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1796968419
+    "updated_at": 1797026567
   },
   "https://www.aikatsu.net/news/": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1796968420
+    "updated_at": 1797026567
   },
   "https://news.google.com/rss/search?q=site:amiami.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1796968420
+    "updated_at": 1797026568
   },
   "https://news.google.com/rss/search?q=site:animate-onlineshop.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1796968421
+    "updated_at": 1797026568
   },
   "https://news.google.com/rss/search?q=%E3%83%9B%E3%83%93%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1796968421
+    "updated_at": 1797026569
   },
   "https://news.google.com/rss/search?q=site:suruga-ya.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1796968421
+    "updated_at": 1797026569
   },
   "https://news.google.com/rss/search?q=site:yodobashi.com+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
-    "signature": "|blocked=False",
-    "matched": [],
-    "updated_at": 1796968422
+    "signature": "ドレスアップコレクション|blocked=False",
+    "matched": [
+      "ドレスアップコレクション"
+    ],
+    "updated_at": 1797026570
   },
   "https://news.google.com/rss/search?q=site:biccamera.com+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1796968422
+    "updated_at": 1797026570
   }
 }
