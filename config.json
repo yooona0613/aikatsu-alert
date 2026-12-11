@@ -1,0 +1,19 @@
+{
+  "targets": [
+    {
+      "name": "テスト監視（サンプル）",
+      "url": "https://example.com",
+      "mode": "keyword",
+      "keywords": [
+        "アイカツ",
+        "ドレスアップコレクション",
+        "予約開始"
+      ],
+      "negative_keywords": [
+        "予約終了",
+        "在庫なし",
+        "売り切れ"
+      ]
+    }
+  ]
+}
