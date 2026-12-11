@@ -15,44 +15,34 @@
       ]
     },
     {
-      "name": "あみあみ（検索）",
-      "url": "https://slist.amiami.jp/top/search/list?s_keywords=%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84+%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%83%83%E3%83%97%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+      "name": "アイカツ！公式サイト（ニュース）",
+      "url": "https://www.aikatsu.net/news/",
       "mode": "keyword",
       "keywords": [
         "ドレスアップコレクション",
         "アンコール"
       ],
-      "negative_keywords": [
-        "販売終了",
-        "予約停止中"
-      ]
+      "negative_keywords": []
     },
     {
-      "name": "アニメイト通販（検索）",
-      "url": "https://www.animate-onlineshop.jp/products/list.php?mode=search&smt=%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84+%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%83%83%E3%83%97%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+      "name": "あみあみ公式X（告知監視）",
+      "url": "https://nitter.net/amiami_figure/rss",
       "mode": "keyword",
       "keywords": [
         "ドレスアップコレクション",
-        "アンコール"
+        "アイカツ"
       ],
-      "negative_keywords": [
-        "販売終了",
-        "在庫なし",
-        "予約受付終了"
-      ]
+      "negative_keywords": []
     },
     {
-      "name": "ホビーステーション（検索）",
-      "url": "https://www.hobbystation-single.jp/product-list?keyword=%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84+%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%83%83%E3%83%97%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+      "name": "アニメイト通販公式X（告知監視）",
+      "url": "https://nitter.net/animateonline/rss",
       "mode": "keyword",
       "keywords": [
         "ドレスアップコレクション",
-        "アンコール"
+        "アイカツ"
       ],
-      "negative_keywords": [
-        "品切れ",
-        "SOLD OUT"
-      ]
+      "negative_keywords": []
     }
   ]
 }
