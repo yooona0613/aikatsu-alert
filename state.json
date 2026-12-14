@@ -2,45 +2,45 @@
   "https://p-bandai.jp/item/search/?q=%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84+%E3%83%89%E3%83%AC%E3%82%B9%E3%82%A2%E3%83%83%E3%83%97%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1797185484
+    "updated_at": 1797235216
   },
   "https://www.aikatsu.net/news/": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1797185485
+    "updated_at": 1797235216
   },
   "https://news.google.com/rss/search?q=site:amiami.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "ドレスアップコレクション|blocked=False",
     "matched": [
       "ドレスアップコレクション"
     ],
-    "updated_at": 1797185486
+    "updated_at": 1797235217
   },
   "https://news.google.com/rss/search?q=site:animate-onlineshop.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1797185486
+    "updated_at": 1797235217
   },
   "https://news.google.com/rss/search?q=%E3%83%9B%E3%83%93%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1797185486
+    "updated_at": 1797235218
   },
   "https://news.google.com/rss/search?q=site:suruga-ya.jp+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1797185487
+    "updated_at": 1797235218
   },
   "https://news.google.com/rss/search?q=site:yodobashi.com+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "ドレスアップコレクション|blocked=False",
     "matched": [
       "ドレスアップコレクション"
     ],
-    "updated_at": 1797185487
+    "updated_at": 1797235219
   },
   "https://news.google.com/rss/search?q=site:biccamera.com+%E3%82%A2%E3%82%A4%E3%82%AB%E3%83%84&hl=ja&gl=JP&ceid=JP:ja": {
     "signature": "|blocked=False",
     "matched": [],
-    "updated_at": 1797185488
+    "updated_at": 1797235219
   }
 }
